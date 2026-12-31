@@ -53,6 +53,8 @@ if belum and st.button(f"Baca {len(belum)} struk", type="primary"):
                 break
         catat("baca", **{k: h[k] for k in ("model", "detik", "token_masuk", "token_keluar")}, peringatan=len(h["peringatan"]))
         hasil[nama] = h
+    else:
+        st.rerun()
 
 semua = []
 for nama in [n for n in foto if n in hasil]:
