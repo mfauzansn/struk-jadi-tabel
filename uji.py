@@ -15,7 +15,7 @@ from pathlib import Path
 from PIL import Image, ImageFilter
 
 from asisten import Asisten
-from umum import MODEL, baca_kunci, buat_client, persen
+from umum import MODEL, Laju, baca_kunci, buat_client, persen
 
 DATA, CATATAN = Path("data"), Path("hasil_uji.jsonl")
 
@@ -75,7 +75,10 @@ if __name__ == "__main__":
         semua = {(b["jenis"], b["berkas"]): b["hasil"] for b in map(json.loads, CATATAN.read_text(encoding="utf-8").splitlines())}
     bot, jenis = Asisten(buat_client(baca_kunci()), MODEL), "buruk" if "--buruk" in sys.argv else "asli"
 
+    laju = Laju()
+
     def baca(berkas):
+        laju.tunggu()
         isi = (DATA / "struk" / berkas).read_bytes()
         return berkas, bot.baca(burukkan(isi) if jenis == "buruk" else isi)
 
