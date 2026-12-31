@@ -1,0 +1,570 @@
+{
+ "s01.jpg": {
+  "cord_test": 1,
+  "barang": [
+   {
+    "nama": "J.STB PROMO",
+    "harga": 17500
+   },
+   {
+    "nama": "Y.B.BAT",
+    "harga": 46000
+   },
+   {
+    "nama": "Y.BASO PROM",
+    "harga": 27500
+   }
+  ],
+  "total": 91000
+ },
+ "s02.jpg": {
+  "cord_test": 3,
+  "barang": [
+   {
+    "nama": "DONAT GULA",
+    "harga": 11000
+   }
+  ],
+  "total": 11000
+ },
+ "s03.jpg": {
+  "cord_test": 4,
+  "barang": [
+   {
+    "nama": "ICE BLACKCOFFE",
+    "harga": 82000
+   },
+   {
+    "nama": "AVOCADO COFFEE",
+    "harga": 61000
+   },
+   {
+    "nama": "CHIKEN KATSU FF",
+    "harga": 51000
+   }
+  ],
+  "total": 174600
+ },
+ "s04.jpg": {
+  "cord_test": 6,
+  "barang": [
+   {
+    "nama": "EGG TART",
+    "harga": 13000
+   },
+   {
+    "nama": "CHOCO CUS ARD PASTRY",
+    "harga": 24000
+   },
+   {
+    "nama": "REDBEAN BREAD",
+    "harga": 9000
+   }
+  ],
+  "total": 46000
+ },
+ "s05.jpg": {
+  "cord_test": 10,
+  "barang": [
+   {
+    "nama": "CINNAMON SUGAR",
+    "harga": 17000
+   }
+  ],
+  "total": 17000
+ },
+ "s06.jpg": {
+  "cord_test": 13,
+  "barang": [
+   {
+    "nama": "BASO KUAH",
+    "harga": 43636
+   },
+   {
+    "nama": "A.MINERAL GELAS",
+    "harga": 3000
+   }
+  ],
+  "total": 51300
+ },
+ "s07.jpg": {
+  "cord_test": 14,
+  "barang": [
+   {
+    "nama": "RedVelvet Cheese Slc",
+    "harga": 38000
+   },
+   {
+    "nama": "Chicken Baked Rice",
+    "harga": 55000
+   },
+   {
+    "nama": "Fish n Chips",
+    "harga": 65000
+   },
+   {
+    "nama": "Mushroom Soup",
+    "harga": 35000
+   },
+   {
+    "nama": "Chamomile",
+    "harga": 25000
+   },
+   {
+    "nama": "Iced Tea",
+    "harga": 20000
+   }
+  ],
+  "total": 281435
+ },
+ "s08.jpg": {
+  "cord_test": 16,
+  "barang": [
+   {
+    "nama": "[LG] BLACK SAKURA",
+    "harga": 59091
+   },
+   {
+    "nama": "LONGAN",
+    "harga": 0
+   },
+   {
+    "nama": "ROASTED ALMOND",
+    "harga": 0
+   },
+   {
+    "nama": "IVANGGO",
+    "harga": 0
+   },
+   {
+    "nama": "IVINERAL WATER (bundling) 5k",
+    "harga": 4545
+   }
+  ],
+  "total": 70000
+ },
+ "s09.jpg": {
+  "cord_test": 17,
+  "barang": [
+   {
+    "nama": "Goblin's Mace",
+    "harga": 25000
+   },
+   {
+    "nama": "Mozarella Hot Dog",
+    "harga": 38000
+   },
+   {
+    "nama": "Chili Pepper Croquette",
+    "harga": 14000
+   },
+   {
+    "nama": "Cheese Croquette",
+    "harga": 14000
+   },
+   {
+    "nama": "Plastik Amook",
+    "harga": 0
+   },
+   {
+    "nama": "Plastik Putih Take Away",
+    "harga": 0
+   }
+  ],
+  "total": 91000
+ },
+ "s10.jpg": {
+  "cord_test": 20,
+  "barang": [
+   {
+    "nama": "cashew nuts chkn",
+    "harga": 64500
+   },
+   {
+    "nama": "garlic pepper beef",
+    "harga": 79500
+   },
+   {
+    "nama": "red curry beef",
+    "harga": 69500
+   },
+   {
+    "nama": "phad thai",
+    "harga": 64500
+   },
+   {
+    "nama": "steamed rice",
+    "harga": 47600
+   }
+  ],
+  "total": 377859
+ },
+ "s11.jpg": {
+  "cord_test": 21,
+  "barang": [
+   {
+    "nama": "NASI GOR SFD TLR",
+    "harga": 35000
+   },
+   {
+    "nama": "ES TEH TAWAR",
+    "harga": 3000
+   }
+  ],
+  "total": 38000
+ },
+ "s12.jpg": {
+  "cord_test": 24,
+  "barang": [
+   {
+    "nama": "5001-Corn Flakes Cookies",
+    "harga": 56000
+   },
+   {
+    "nama": "5003-Chokoreto Cookies",
+    "harga": 62000
+   },
+   {
+    "nama": "6002-Plastic Bag Medium",
+    "harga": 0
+   }
+  ],
+  "total": 118000
+ },
+ "s13.jpg": {
+  "cord_test": 25,
+  "barang": [
+   {
+    "nama": "TWIST STRAWBERRY DONUT",
+    "harga": 10000
+   },
+   {
+    "nama": "TLJ CROQUETTE",
+    "harga": 17000
+   },
+   {
+    "nama": "POTATO PEPPER BAGEL",
+    "harga": 16000
+   }
+  ],
+  "total": 43000
+ },
+ "s14.jpg": {
+  "cord_test": 27,
+  "barang": [
+   {
+    "nama": "PKT AYAM",
+    "harga": 33000
+   },
+   {
+    "nama": "GULAI OTAK",
+    "harga": 23000
+   }
+  ],
+  "total": 61600
+ },
+ "s15.jpg": {
+  "cord_test": 28,
+  "barang": [
+   {
+    "nama": "SAMGYOPSAL",
+    "harga": 194000
+   },
+   {
+    "nama": "SUL LUNG TANG",
+    "harga": 75000
+   },
+   {
+    "nama": "MAKOLI",
+    "harga": 100000
+   }
+  ],
+  "total": 426195
+ },
+ "s16.jpg": {
+  "cord_test": 29,
+  "barang": [
+   {
+    "nama": "COLD OCHA",
+    "harga": 10909
+   },
+   {
+    "nama": "BCA PROMO",
+    "harga": 54455
+   },
+   {
+    "nama": "ABURA UDON SPICY",
+    "harga": 0
+   },
+   {
+    "nama": ":-KAKE UDON",
+    "harga": 0
+   },
+   {
+    "nama": "SKEWERED SHUMAI",
+    "harga": 12727
+   },
+   {
+    "nama": "SKEWERED TOFU ROLL",
+    "harga": 12727
+   },
+   {
+    "nama": "EBI TEMPURA",
+    "harga": 13636
+   },
+   {
+    "nama": "KITSUNE UDON (KIDS)",
+    "harga": 28182
+   }
+  ],
+  "total": 145900
+ },
+ "s17.jpg": {
+  "cord_test": 31,
+  "barang": [
+   {
+    "nama": "SALMON PESTO",
+    "harga": 85500
+   },
+   {
+    "nama": "SALMON PESTO",
+    "harga": 85500
+   }
+  ],
+  "total": 113886
+ },
+ "s18.jpg": {
+  "cord_test": 33,
+  "barang": [
+   {
+    "nama": "GRILLED BABY POTATO (R",
+    "harga": 50500
+   },
+   {
+    "nama": "HOT TUNA",
+    "harga": 67000
+   },
+   {
+    "nama": "HOT TUNA",
+    "harga": 67000
+   }
+  ],
+  "total": 148127
+ },
+ "s19.jpg": {
+  "cord_test": 35,
+  "barang": [
+   {
+    "nama": "TWIST DONUT",
+    "harga": 18000
+   },
+   {
+    "nama": "BANANA DONUT",
+    "harga": 11000
+   },
+   {
+    "nama": "CREAMCHEESE BREAD",
+    "harga": 13000
+   },
+   {
+    "nama": "FRANKFRUT SAUSAGE ROLL",
+    "harga": 12000
+   }
+  ],
+  "total": 54000
+ },
+ "s20.jpg": {
+  "cord_test": 38,
+  "barang": [
+   {
+    "nama": "XLB Org Pork 10x",
+    "harga": 78000
+   },
+   {
+    "nama": "Sicito Babi",
+    "harga": 65000
+   },
+   {
+    "nama": "Hotplate Tahu",
+    "harga": 58000
+   },
+   {
+    "nama": "DF Fish Fillet Garlc",
+    "harga": 108000
+   },
+   {
+    "nama": "LM Pork Belly",
+    "harga": 88000
+   },
+   {
+    "nama": "Siew Mai",
+    "harga": 38800
+   },
+   {
+    "nama": "Kwan Yin Cup",
+    "harga": 50000
+   },
+   {
+    "nama": "Herbal Jelly",
+    "harga": 38000
+   },
+   {
+    "nama": "Onde-Onde",
+    "harga": 38000
+   }
+  ],
+  "total": 664329
+ },
+ "s21.jpg": {
+  "cord_test": 45,
+  "barang": [
+   {
+    "nama": "Lemon Tea (L).",
+    "harga": 25000
+   },
+   {
+    "nama": "Mike & Ike Original",
+    "harga": 28000
+   },
+   {
+    "nama": "Mike & Berry",
+    "harga": 28000
+   },
+   {
+    "nama": "Roti Keju Manis.",
+    "harga": 7000
+   }
+  ],
+  "total": 88000
+ },
+ "s22.jpg": {
+  "cord_test": 47,
+  "barang": [
+   {
+    "nama": "COPIA 1 /GB",
+    "harga": 45000
+   },
+   {
+    "nama": "PLASTIC BAG RED CENTRAL SI",
+    "harga": 0
+   },
+   {
+    "nama": "COPIA 1 /GB",
+    "harga": 18000
+   }
+  ],
+  "total": 63000
+ },
+ "s23.jpg": {
+  "cord_test": 70,
+  "barang": [
+   {
+    "nama": "UDANG RE",
+    "harga": 432000
+   },
+   {
+    "nama": "=*LARGE*==",
+    "harga": 0
+   },
+   {
+    "nama": "AYM GR JUN NJAN",
+    "harga": 108000
+   },
+   {
+    "nama": "=*MEDIUM*=",
+    "harga": 0
+   },
+   {
+    "nama": "SAPO TH SEAFOOD",
+    "harga": 172000
+   },
+   {
+    "nama": "=*LARGE*==",
+    "harga": 0
+   },
+   {
+    "nama": "POCAI 3",
+    "harga": 222000
+   },
+   {
+    "nama": "=*MEDIUM*=",
+    "harga": 0
+   },
+   {
+    "nama": "GURAME FILLET M",
+    "harga": 163000
+   },
+   {
+    "nama": "ASAM MANIS",
+    "harga": 0
+   },
+   {
+    "nama": "BIHUN GORENG JJ",
+    "harga": 116000
+   },
+   {
+    "nama": "=*LARGE*==",
+    "harga": 0
+   },
+   {
+    "nama": "ICED TEA",
+    "harga": 60000
+   },
+   {
+    "nama": "NASI PUTIH",
+    "harga": 70000
+   }
+  ],
+  "total": 1565938
+ },
+ "s24.jpg": {
+  "cord_test": 85,
+  "barang": [
+   {
+    "nama": "Nasi Putih",
+    "harga": 30000
+   },
+   {
+    "nama": "Nasi Tambah",
+    "harga": 7000
+   },
+   {
+    "nama": "Ayam Pop",
+    "harga": 40000
+   },
+   {
+    "nama": "Samabal SP",
+    "harga": 11000
+   },
+   {
+    "nama": "Sambal Gabus Asin Cb",
+    "harga": 18000
+   },
+   {
+    "nama": "Kerupuk Kuah",
+    "harga": 15000
+   },
+   {
+    "nama": "Ikan Bawal Besa",
+    "harga": 28500
+   },
+   {
+    "nama": "Telur Dadar",
+    "harga": 10000
+   },
+   {
+    "nama": "Teh Es",
+    "harga": 7000
+   },
+   {
+    "nama": "Teh Manis",
+    "harga": 9000
+   },
+   {
+    "nama": "Es Batu",
+    "harga": 4000
+   }
+  ],
+  "total": 197450
+ }
+}
