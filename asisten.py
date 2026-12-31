@@ -77,7 +77,8 @@ def periksa(data, toleransi=100):
         dasar = {jumlah, jumlah - diskon} | ({data["subtotal"], data["subtotal"] - diskon} if data["subtotal"] is not None else set())
         tambah = {0, data["layanan"] or 0, data["pajak"] or 0, (data["layanan"] or 0) + (data["pajak"] or 0)}
         if min(abs(d + t - data["total"]) for d in dasar for t in tambah) > toleransi:
-            pesan.append(f"Total {data['total']:,} tidak cocok dengan hitungan dari barang, pajak, dan layanan.".replace(",", "."))
+            total = f"{data['total']:,}".replace(",", ".")
+            pesan.append(f"Total {total} tidak cocok dengan hitungan dari barang, pajak, dan layanan.")
     return pesan
 
 
