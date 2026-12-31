@@ -2,6 +2,7 @@
 import json
 import os
 import re
+import threading
 import time
 import traceback
 
@@ -47,6 +48,20 @@ def ulang(fungsi, coba=3, jeda=10):
             if kode_galat(e) not in (429, 500, 503, 504) or k == coba:
                 raise
             time.sleep(jeda * k)
+
+
+class Laju:
+    """Batasi panggilan per menit. Tier gratis Gemini membatasi permintaan per menit, jadi skrip uji perlu menahan diri."""
+
+    def __init__(self, per_menit=12):
+        self.selang, self.berikut, self.kunci = 60 / per_menit, 0.0, threading.Lock()
+
+    def tunggu(self):
+        with self.kunci:
+            kini = time.monotonic()
+            giliran = max(kini, self.berikut)
+            self.berikut = giliran + self.selang
+        time.sleep(giliran - kini)
 
 
 def dengan_cadangan(fungsi):
