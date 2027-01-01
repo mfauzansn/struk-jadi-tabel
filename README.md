@@ -40,7 +40,7 @@ Tambahkan minimal satu: foto strukmu sendiri sebagai soal uji (tutup dulu data p
 
 ## Contoh hasil jadi
 
-Branch [`contoh-jadi`](../../tree/contoh-jadi) berisi satu cara menyelesaikannya. Buka sesudah kamu mencoba tiap tahap sendiri. Kalau dipakai untuk
+Branch [`contoh-jadi`](https://github.com/mfauzansn/struk-jadi-tabel/tree/contoh-jadi) berisi satu cara menyelesaikannya. Buka sesudah kamu mencoba tiap tahap sendiri. Kalau dipakai untuk
 portofolio, tulis bagian mana yang kamu kerjakan dan apa yang kamu ubah, karena itulah yang ditanyakan saat interview.
 
 ## Sumber data
